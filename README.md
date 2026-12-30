@@ -1,35 +1,141 @@
-👋 Hello, I'm Rahul Yadav
-<h3 align="center">Aspiring Software Developer | Java Backend Developer</h3>💻 Java • Spring Boot • React • MySQL • Data Structures & Algorithms
-I am a Computer Science and Engineering student interested in building real-world applications, developing backend systems, and solving problems through programming.
-🚀 About Me
+<div align="center">
+
+<table>
+<tr>
+<td width="65%" valign="middle">
+
+<h1>👋 Hello, I'm Rahul Yadav</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Java+Developer;Backend+Developer;Aspiring+Full+Stack+Developer" alt="Typing SVG"/>
+
+### B.Tech CSE Student • Java Developer • Backend Development
+
+Building practical software projects, learning backend engineering, and solving problems through Data Structures & Algorithms.
+
+<h3>🚀 About Me</h3>
+
 - 🎓 B.Tech CSE Student at St. Martin's Engineering College
-- 💻 Interested in Java and backend development
-- ☕ Learning Java, Spring Boot, and REST API development
-- 🔧 Building backend applications and working with databases
-- 🗄️ Familiar with MySQL
-- 🧠 Practicing Data Structures & Algorithms on LeetCode
-- 🚀 Exploring AI technologies and building real-world projects
-🛠️ Technical Skills
-- Languages: Java, Python, JavaScript
-- Frontend: HTML, CSS, JavaScript, React
-- Backend: Java, Spring Boot, REST APIs
-- Databases: MySQL
-- Tools: Git, GitHub, VS Code
-- Core Concepts: OOP, DBMS, Data Structures & Algorithms
-📌 Featured Projects
-1. Edu.in – ERP Management System
-- Developing an ERP platform for educational institutions.
-- Built with a Spring Boot backend, React frontend, and MySQL database.
-- Working on authentication, faculty management, and student management.
-2. AI-Based Real-Time Facial Recognition Attendance System
-- Developed an AI-powered attendance system using webcam-based face recognition.
-- Used Python, OpenCV, FaceNet, and MySQL.
-- Automates student identification and attendance tracking.
-📊 GitHub Statistics
+- ☕ Learning Java and Spring Boot backend development
+- 🔧 Building RESTful APIs and backend applications
+- 🗄️ Working with MySQL
+- 📚 Practicing Data Structures & Algorithms on LeetCode
+- ⚡ Interested in AI-powered applications and real-world software projects
+
+<br>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="YOUR_LEETCODE_URL">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+# 💻 Tech Stack
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>💡 Programming Languages</h3>
+
+<img src="https://skillicons.dev/icons?i=java,python,javascript"/>
+
+<h3>⚙️ Backend & Frontend</h3>
+
+<img src="https://skillicons.dev/icons?i=spring,react,html,css"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🗄️ Databases</h3>
+
+<img src="https://skillicons.dev/icons?i=mysql"/>
+
+<h3>🛠️ Tools & Technologies</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,opencv"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+<h1 align="center">🚀 Featured Projects</h1>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏫 Edu.in – ERP Management System</h3>
+
+An educational institution management platform.
+
+- React-based frontend
+- Spring Boot backend
+- MySQL database integration
+- Working on authentication and academic/administrative modules
+
+<b>Stack:</b> Java, Spring Boot, React, MySQL
+
+</td>
+<td width="50%" valign="top">
+
+<h3>👨‍💻 AI-Based Facial Recognition Attendance System</h3>
+
+A webcam-based student attendance application.
+
+- Face detection using MTCNN
+- Face recognition using FaceNet
+- Face matching using Euclidean distance
+- Attendance records stored in MySQL
+
+<b>Stack:</b> Python, OpenCV, facenet-pytorch, NumPy, Pandas, MySQL
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧠 Currently Learning
+
+- Java problem solving and Data Structures & Algorithms
+- Spring Boot and REST API development
+- Database design and SQL
+- Full-stack application development
+- Software design and real-world project development
+
+---
+
 <!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
-🌐 Connect With Me
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: YOUR_LINKEDIN_URL
-- LeetCode: YOUR_LEETCODE_URL
-- Portfolio: YOUR_PORTFOLIO_URL
-⭐ Always learning, always building, always improving.
+
+## 📊 GitHub Activity
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+<br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages"/>
+</p>
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=58A6FF&style=for-the-badge" alt="Profile views"/>
+</p>
+
+---
+
+<p align="center">⭐ Always learning, building, and improving.</p>
